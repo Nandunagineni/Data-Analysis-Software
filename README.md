@@ -37,16 +37,16 @@ Data-Analysis-Software/
 ## Application Screenshots
 
 ### Main Window
-![Main Window](screenshots/1)
+![Main Window](screenshots/1.png)
 
 ### Data Preview
-![Data Preview](screenshots/2)
+![Data Preview](screenshots/2.png)
 
 ### Interactive Report Builder
-![Interactive Report](screenshots/3)
+![Interactive Report](screenshots/3.png)
 
 ### Chart Builder
-![Chart Builder](screenshots/4)
+![Chart Builder](screenshots/4.png)
 
 ## How to Run
 
